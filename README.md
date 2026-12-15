@@ -1,6 +1,6 @@
 # Trendora Customer Purchase & Performance Analysis
 
-![Header Image](header_image.jpeg)
+![Header Image](header_image)
 
 ## Executive Summary
 An exploratory and descriptive analysis of 3,900 customer transactions at Trendora generated $233,081.00 in total revenue and an average review rating of 3.75 (3.749948718 exact). 

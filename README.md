@@ -1,1 +1,3 @@
-# tendora-purchase-analysis
+# Trendora Customer Purchase & Performance Analysis
+
+![Header Image]

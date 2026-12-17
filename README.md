@@ -26,7 +26,7 @@ The dataset comprises 3,900 customer purchase records organized across 18 attrib
   
 ## Key Findings
 - Total Revenue: $233,081.00 across 3,900 unique customers (average spend of $59.76 per customer).
-- Customer Satisfaction: Average review rating sits at 3.75 / 5.00 (3.749948718), indicating moderate-to-positive satisfaction with room to improve.
+- Customer Satisfaction: Average review rating sits at 3.75 / 5.00, indicating moderate-to-positive satisfaction with room to improve.
 - Top Revenue-Generating Items: Blouse leads all products at $10,410.00, followed by Shirt ($10,332.00), Dress ($10,320.00), Pants ($10,090.00), and Jewelry ($10,010.00).
 - Demographic & Seasonal Drivers: The 50–59 age bracket leads spending at $43,916.00 (virtually tied with 60–70 at $43,909.00), while Fall represents the strongest revenue season at $60,018.00.
 - Payment Diversity: Revenue is distributed evenly across Cash ($60,333.00), Credit Card ($60,276.00), Debit Card ($55,928.00), and Bank Transfer ($56,544.00).

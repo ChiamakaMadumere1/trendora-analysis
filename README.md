@@ -17,9 +17,9 @@ Trendora is a growing fashion brand serving both online and in-store customers. 
 
 ## Data Overview
 The dataset comprises 3,900 customer purchase records organized across 18 attributes:
-- Customer Demographics: Customer ID, Age Group, Gender, Location.
-- Product & Order Details: Item Purchased, Category, Size, Color, Season, Purchase Amount (USD).
-- Engagement & Fulfillment: Review Rating, Subscription Status, Shipping Type, Promo Code Used, Previous Purchases, Payment Method, Discount Value.
+- Customer Demographics: Customer ID, Age Group, Gender, Location
+- Product & Order Details: Item Purchased, Category, Size, Color, Season, Purchase Amount (USD)
+- Engagement & Fulfillment: Review Rating, Subscription Status, Shipping Type, Promo Code Used, Previous Purchases, Payment Method, Discount Value
 
 ## Data Preview
 ![Data Preview](data_preview.PNG)

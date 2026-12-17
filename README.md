@@ -40,7 +40,7 @@ Before building PivotTables and visuals, the raw dataset (Raw data) was prepared
 -	Data Type Formatting: Formatted Purchase Amount (USD) as currency ($) and verified numeric precision for Review Rating, Previous Purchases, and Discount Value.
 -	Structured Table Conversion: Converted the cleaned dataset into an Excel Table to ensure reliable dynamic referencing for downstream PivotTables and slicers.
 
-## . Detailed Findings & Analysis
+## Detailed Findings & Analysis
 - Top 5 Purchased Items ($51,162.00 Combined): Apparel staples dominate Trendora's top revenue mix, generating 21.95% of total company revenue across just five items:
   Blouse: $10,410.00,
   Shirt: $10,332.00,
